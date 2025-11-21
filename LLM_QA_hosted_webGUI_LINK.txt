@@ -1,5 +1,5 @@
-Name:
-Matric Number:
+Name:ochuwa treasure sodje
+Matric Number:23ch034241
 
 live url: https://llm-qa-ochuwa-23ch034241.onrender.com
 github repo: https://github.com/ochuwaaa/LLM_QA_OCHUWA_23CH034241
